@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - The Vampire Diaries Fan Page</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estiloprincipal.css">
+</head>
+<body>
+    <h1 class="sticky-titulo">Contacto</h1>
+    <header>
+        <nav class="nav-bar">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="temporadas.html">Temporadas</a></li>
+                <li><a href="personajes.html">Personajes</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <p style="text-align: center">Si tienes alguna pregunta o comentario, <br>
+           no dudes en ponerte en contacto con nosotros a través del siguiente formulario:</p>
+        <form class="form-contacto" method="post">
+            <label for="name">Nombre:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Mensaje:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+        <p style="text-align: center;">Mi nombre es Carolina, ¡Gracias por visitar mi fanpage!</p>
+        <img src="img/foto.jpeg" alt="Foto contacto" class="foto-contacto">
+    </main>
+    <footer>
+        <p>Derechos reservados</p>
+    </footer>
+</body>
+</html>
